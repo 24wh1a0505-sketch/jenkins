@@ -1,7 +1,7 @@
- cat > StudentGrade.java <<'EOF'
 import java.util.Scanner;
 
 public class StudentGrade {
+
     public static void main(String[] args) {
 
         Scanner sc = new Scanner(System.in);
@@ -31,30 +31,20 @@ public class StudentGrade {
         System.out.println("Total Marks: " + total + "/400");
         System.out.println("Percentage: " + percentage + "%");
 
-        if (percentage >= 90)
+        if (percentage >= 90) {
             System.out.println("Grade: A+");
-        else if (percentage >= 80)
+        } else if (percentage >= 80) {
             System.out.println("Grade: A");
-        else if (percentage >= 70)
+        } else if (percentage >= 70) {
             System.out.println("Grade: B");
-        else if (percentage >= 60)
+        } else if (percentage >= 60) {
             System.out.println("Grade: C");
-        else if (percentage >= 50)
+        } else if (percentage >= 50) {
             System.out.println("Grade: D");
-        else
+        } else {
             System.out.println("Grade: F");
+        }
 
         sc.close();
     }
 }
-EOF
-
-javac StudentGrade.java
-
-java StudentGrade <<EOF
-Swathi
-85
-90
-78
-88
-EOF
